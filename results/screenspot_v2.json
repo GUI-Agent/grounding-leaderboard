@@ -700,7 +700,7 @@
   },
   "Manina-4B-HD-1.0": {
     "link": "https://huggingface.co/manina-ai/Manina-4B-HD-1.0",
-    "description": "4B single-pass spatial readout model built on Qwen/Qwen3.5-4B (max 1,280 visual tokens, greedy, zero zoom-in). Per-sample predictions (1,272 rows, SHA-256: 485d165b17aa4c0ccae77f541931c75120d89890b65f099b8df4162cba42c036) and live ZeroGPU verification included in repo.",
+    "description": "4B single-pass spatial readout model built on Qwen/Qwen3.5-4B (max 1,280 visual tokens, greedy, zero zoom-in). Per-sample predictions (1,272 rows, SHA-256: 485d165b17aa4c0ccae77f541931c75120d89890b65f099b8df4162cba42c036) and live ZeroGPU verification included in repo. Historical predictions rescored by the maintainer against the official ScreenSpot-v2 annotations; no fresh inference.",
     "results": {
       "platform": {
         "desktop": {
