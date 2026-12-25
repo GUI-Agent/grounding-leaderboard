@@ -1,4 +1,28 @@
 {
+  "Navi V-ReAct (2-Stage Foveated Grounding, Qwen3.5-397B)": {
+    "link": "https://github.com/nandhak6197-a11y/grounding-leaderboard",
+    "description": "Training-free generalized 2-stage aspect-aware foveated grounding pipeline (Stage-1 full-frame + Stage-2 native-resolution zoom crop + Stage-3 self-consistency-gated A/B arbitration) with stock Qwen3.5-397B (effort=low, temp=0.0). Uniform single-codebase evaluation across all 1,272 ScreenSpot-v2 samples (s1_err=0, s2_err=0; Desktop #1 at 97.71%; SHA-256: 9dc5fafc093f948f...).",
+    "results": {
+      "platform": {
+        "desktop": {
+          "icon": 0.9762,
+          "text": 0.9778,
+          "avg": 0.9771
+        },
+        "web": {
+          "icon": 0.903,
+          "text": 0.9571,
+          "avg": 0.9323
+        },
+        "mobile": {
+          "icon": 0.9424,
+          "text": 0.9806,
+          "avg": 0.9644
+        }
+      },
+      "overall_avg": 0.9544
+    }
+  },
   "duvoai/duvo-eye-1": {
     "link": "https://huggingface.co/duvoai/duvo-eye-1",
     "description": "Holo-3.1-35B-A3B + LoRA (rank 64, alpha 128, 1 epoch) trained on duvoai/SynthUI. Self-reported; per-sample predictions public at duvoai/duvo-eye-1-evals.",
