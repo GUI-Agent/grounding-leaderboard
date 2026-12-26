@@ -1,7 +1,7 @@
 {
   "Navi Mark -7": {
     "link": "https://github.com/nandhak6197-a11y/grounding-leaderboard",
-    "description": "Training-free multi-stage visual grounding pipeline built on stock Qwen3.5-397B (temp=0.0). Uniform single-codebase evaluation across all 1,272 ScreenSpot-v2 samples (api_errors=0; SHA-256: d09713ceaa79de46...).",
+    "description": "Training-free multi-stage visual grounding pipeline built on stock Qwen3.5-397B (temp=0.0). Uniform single-codebase evaluation across all 1,272 ScreenSpot-v2 samples (api_errors=0; SHA-256: 8a5801a7c407591f...).",
     "results": {
       "platform": {
         "desktop": {
