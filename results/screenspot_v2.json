@@ -1,7 +1,7 @@
 {
   "Navi Mark -7": {
     "link": "https://github.com/nandhak6197-a11y/grounding-leaderboard",
-    "description": "Training-free generalized 2-stage aspect-aware foveated grounding pipeline (Stage-1 full-frame + Stage-2 native-resolution zoom crop + Stage-3 wide-context swap-debiased A/B arbitration) with stock Qwen3.5-397B (effort=medium with bounded medium->low retry, temp=0.0). Uniform single-codebase evaluation across all 1,272 ScreenSpot-v2 samples (api_errors=0; Mobile 97.10%, Desktop 97.71%, Web 95.74%; SHA-256: d09713ceaa79de46...).",
+    "description": "Training-free multi-stage visual grounding pipeline built on stock Qwen3.5-397B (temp=0.0). Uniform single-codebase evaluation across all 1,272 ScreenSpot-v2 samples (api_errors=0; SHA-256: d09713ceaa79de46...).",
     "results": {
       "platform": {
         "desktop": {
