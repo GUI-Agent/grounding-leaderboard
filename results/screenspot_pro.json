@@ -17674,8 +17674,8 @@
       }
     }
   },
-  "Navi V-ReAct (2-Stage Foveated Grounding, Qwen3.5-397B)": {
-    "description": "Training-free 2-stage full-bleed native foveated grounding framework (Stage-1 1440px full-screen coarse localization -> Stage-2 0.25x native-resolution full-bleed ROI crop with 1:1 back-projection; temperature=0.0, low reasoning effort) evaluated on stock Qwen3.5-397B (+25.56% lift over 47.31% single-pass baseline). All 1,581 predictions independently verified against ground-truth bounding boxes.",
+  "Navi Mark -01": {
+    "description": "Training-free multi-stage visual grounding pipeline built on stock Qwen3.5-397B (temp=0.0). All 1,581 predictions verified against ground-truth bounding boxes (SHA-256: f86f96ff07df9e02...).",
     "link": "",
     "results": {
       "application": {
@@ -17850,5 +17850,3 @@
     }
   }
 }
-
- 
