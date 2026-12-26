@@ -1,7 +1,7 @@
 {
   "Navi Mark -7": {
     "link": "https://github.com/nandhak6197-a11y/grounding-leaderboard",
-    "description": "Training-free generalized 2-stage aspect-aware foveated grounding pipeline (Stage-1 full-frame + Stage-2 native-resolution zoom crop + Stage-3 self-consistency-gated A/B arbitration) with stock Qwen3.5-397B (effort=low, temp=0.0). Uniform single-codebase evaluation across all 1,272 ScreenSpot-v2 samples (s1_err=0, s2_err=0; Desktop #1 at 97.71%; SHA-256: 9dc5fafc093f948f...).",
+    "description": "Training-free generalized 2-stage aspect-aware foveated grounding pipeline (Stage-1 full-frame + Stage-2 native-resolution zoom crop + Stage-3 wide-context swap-debiased A/B arbitration) with stock Qwen3.5-397B (effort=medium with bounded medium->low retry, temp=0.0). Uniform single-codebase evaluation across all 1,272 ScreenSpot-v2 samples (api_errors=0; Mobile 97.10%, Desktop 97.71%, Web 95.74%; SHA-256: d09713ceaa79de46...).",
     "results": {
       "platform": {
         "desktop": {
@@ -10,17 +10,17 @@
           "avg": 0.9771
         },
         "web": {
-          "icon": 0.903,
-          "text": 0.9571,
-          "avg": 0.9323
+          "icon": 0.9409,
+          "text": 0.9714,
+          "avg": 0.9574
         },
         "mobile": {
-          "icon": 0.9424,
-          "text": 0.9806,
-          "avg": 0.9644
+          "icon": 0.9476,
+          "text": 0.9884,
+          "avg": 0.971
         }
       },
-      "overall_avg": 0.9544
+      "overall_avg": 0.967
     }
   },
   "duvoai/duvo-eye-1": {
