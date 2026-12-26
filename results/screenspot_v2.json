@@ -1,4 +1,28 @@
 {
+  "Navi Mark -7": {
+    "link": "https://github.com/nandhak6197-a11y/grounding-leaderboard",
+    "description": "Training-free multi-stage visual grounding pipeline built on stock Qwen3.5-397B (temp=0.0). Uniform single-codebase evaluation across all 1,272 canonical OS-Copilot/ScreenSpot-v2 samples (api_errors=0; SHA-256: 63cc769bcc31f433...).",
+    "results": {
+      "platform": {
+        "desktop": {
+          "icon": 0.9785714285714285,
+          "text": 0.9896907216494846,
+          "avg": 0.9850299401197605
+        },
+        "web": {
+          "icon": 0.9408866995073891,
+          "text": 0.9743589743589743,
+          "avg": 0.9588100686498856
+        },
+        "mobile": {
+          "icon": 0.943127962085308,
+          "text": 0.9862068965517241,
+          "avg": 0.9680638722554891
+        }
+      },
+      "overall_avg": 0.9693396226415094
+    }
+  },
   "duvoai/duvo-eye-1": {
     "link": "https://huggingface.co/duvoai/duvo-eye-1",
     "description": "Holo-3.1-35B-A3B + LoRA (rank 64, alpha 128, 1 epoch) trained on duvoai/SynthUI. Self-reported; per-sample predictions public at duvoai/duvo-eye-1-evals.",
