@@ -17500,8 +17500,8 @@
     }
   },
   "DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)": {
-    "link": "https://github.com/milesWWW/dvb-fovea-grounding",
-    "description": "Training-free Cross-Model Foveal Saccade & 5-Proposal Spatial Kernel Consensus (R=20px, zero VLM self-judge calls) combining Qwen3.8-27B (Q4_K_M), Holo1.5-3B (bf16), and Qwen3.5-9B-4bit on consumer local hardware (1x RTX 4090 + 1x Mac Mini). Full 1,581-sample predictions and reproducible code included in repo.",
+    "link": "https://github.com/milesWWW/dvb-fovea-grounding/tree/372f141545d04922a1ca85855d075dee581ae42e",
+    "description": "DVB-Fovea v1 combines five proposals from Qwen3.8-27B, Holo1.5-3B and Qwen3.5-9B using spatial consensus within 20 pixels. The link points to the original code and predictions for all 1,581 examples.",
     "results": {
       "group": {
         "CAD": {
@@ -17675,7 +17675,7 @@
     }
   },
   "GAMA-27B-LoRA": {
-    "description": "Qwen3.5-27B + BH-Language-AI/lumi-vl-27b-cua LoRA (r=64); official ScreenSpot-Pro harness, greedy, single pass, no zoom; per-item predictions: github.com/gamai-io/cua/predictions/sspro_27b_nozoom.jsonl",
+    "description": "Standalone lumi-vl-27b-cua (Qwen3.5-27B with a rank-64 LoRA), greedy decoding. One pass on the full screenshot. All 1,581 predictions were rescored against the official annotations. https://github.com/gamai-io/cua/blob/main/predictions/sspro_27b_nozoom.jsonl",
     "link": "https://huggingface.co/BH-Language-AI/lumi-vl-27b-cua",
     "results": {
       "overall": {
@@ -17850,7 +17850,7 @@
     }
   },
   "GAMA-27B-LoRA-Zoom50": {
-    "description": "same LoRA; one zoom pass at 50% crop around the first prediction, mapped back; per-item: github.com/gamai-io/cua/predictions/sspro_27b_zoom50.jsonl",
+    "description": "Standalone lumi-vl-27b-cua (Qwen3.5-27B with a rank-64 LoRA), greedy decoding. A second pass refines the first prediction on a 50% crop resized to the original image dimensions. All 1,581 predictions were rescored against the official annotations. https://github.com/gamai-io/cua/blob/main/predictions/sspro_27b_zoom50.jsonl",
     "link": "https://huggingface.co/BH-Language-AI/lumi-vl-27b-cua",
     "results": {
       "overall": {
@@ -18025,8 +18025,8 @@
     }
   },
   "Navi Mark -01": {
-    "description": "Training-free multi-stage visual grounding pipeline built on stock Qwen3.5-397B (temp=0.0). All 1,581 predictions verified against ground-truth bounding boxes (SHA-256: f86f96ff07df9e02...).",
-    "link": "",
+    "description": "Multi-stage visual grounding with stock Qwen3.5-397B at temperature 0. All 1,581 predictions were rescored against the official annotations. The prediction file and its SHA-256 checksum are available in PR #7.",
+    "link": "https://github.com/GUI-Agent/grounding-leaderboard/pull/7",
     "results": {
       "application": {
         "android_studio": {
@@ -18196,6 +18196,1231 @@
         "avg": 0.7286527514231499,
         "icon": 0.5860927152317881,
         "text": 0.8167860798362334
+      }
+    }
+  },
+  "KV-Ground-V2 (T1, single call)": {
+    "link": "https://huggingface.co/kingsware-ai/KV-Ground-V2",
+    "description": "KV-Ground-V2 27B. One call on the full screenshot. English, temperature 0 on H100. Of three runs, h100_t1_r1 was closest to the mean. All 1,581 predictions were rescored against the official annotations.",
+    "results": {
+      "overall": {
+        "text": 0.9027635619242579,
+        "icon": 0.6026490066225165,
+        "avg": 0.7881087919038583
+      },
+      "group": {
+        "Scientific": {
+          "text": 0.9166666666666666,
+          "icon": 0.5363636363636364,
+          "avg": 0.7519685039370079
+        },
+        "Office": {
+          "text": 0.9661016949152542,
+          "icon": 0.7169811320754716,
+          "avg": 0.908695652173913
+        },
+        "CAD": {
+          "text": 0.8578680203045685,
+          "icon": 0.453125,
+          "avg": 0.7586206896551724
+        },
+        "OS": {
+          "text": 0.9252336448598131,
+          "icon": 0.6067415730337079,
+          "avg": 0.7806122448979592
+        },
+        "Dev": {
+          "text": 0.948051948051948,
+          "icon": 0.696551724137931,
+          "avg": 0.8260869565217391
+        },
+        "Creative": {
+          "text": 0.8333333333333334,
+          "icon": 0.5804195804195804,
+          "avg": 0.7272727272727273
+        }
+      },
+      "application": {
+        "macos_common": {
+          "text": 0.9047619047619048,
+          "icon": 0.6086956521739131,
+          "avg": 0.8
+        },
+        "unreal_engine": {
+          "text": 1.0,
+          "icon": 0.5,
+          "avg": 0.9142857142857143
+        },
+        "origin": {
+          "text": 0.8947368421052632,
+          "icon": 0.3023255813953488,
+          "avg": 0.4838709677419355
+        },
+        "inventor": {
+          "text": 0.9322033898305084,
+          "icon": 0.2727272727272727,
+          "avg": 0.8285714285714286
+        },
+        "excel": {
+          "text": 0.9411764705882353,
+          "icon": 0.7692307692307693,
+          "avg": 0.90625
+        },
+        "matlab": {
+          "text": 0.8783783783783784,
+          "icon": 0.7368421052631579,
+          "avg": 0.8494623655913979
+        },
+        "photoshop": {
+          "text": 0.8846153846153846,
+          "icon": 0.8,
+          "avg": 0.8431372549019608
+        },
+        "blender": {
+          "text": 0.6428571428571429,
+          "icon": 0.8,
+          "avg": 0.676056338028169
+        },
+        "fruitloops": {
+          "text": 0.8076923076923077,
+          "icon": 0.25806451612903225,
+          "avg": 0.5087719298245614
+        },
+        "vivado": {
+          "text": 0.8958333333333334,
+          "icon": 0.59375,
+          "avg": 0.775
+        },
+        "windows_common": {
+          "text": 0.9411764705882353,
+          "icon": 0.574468085106383,
+          "avg": 0.7283950617283951
+        },
+        "powerpoint": {
+          "text": 0.9649122807017544,
+          "icon": 0.64,
+          "avg": 0.8658536585365854
+        },
+        "autocad": {
+          "text": 0.6666666666666666,
+          "icon": 0.2857142857142857,
+          "avg": 0.5882352941176471
+        },
+        "vscode": {
+          "text": 0.9393939393939394,
+          "icon": 0.7727272727272727,
+          "avg": 0.8727272727272727
+        },
+        "illustrator": {
+          "text": 1.0,
+          "icon": 0.5789473684210527,
+          "avg": 0.7419354838709677
+        },
+        "stata": {
+          "text": 1.0,
+          "icon": 0.6097560975609756,
+          "avg": 0.673469387755102
+        },
+        "pycharm": {
+          "text": 0.925,
+          "icon": 0.7368421052631579,
+          "avg": 0.8333333333333334
+        },
+        "eviews": {
+          "text": 0.9767441860465116,
+          "icon": 1.0,
+          "avg": 0.98
+        },
+        "word": {
+          "text": 0.9855072463768116,
+          "icon": 0.8,
+          "avg": 0.9523809523809523
+        },
+        "premiere": {
+          "text": 0.8571428571428571,
+          "icon": 0.625,
+          "avg": 0.75
+        },
+        "linux_common": {
+          "text": 0.9354838709677419,
+          "icon": 0.6842105263157895,
+          "avg": 0.84
+        },
+        "vmware": {
+          "text": 1.0,
+          "icon": 0.7777777777777778,
+          "avg": 0.9512195121951219
+        },
+        "davinci": {
+          "text": 0.9523809523809523,
+          "icon": 0.6086956521739131,
+          "avg": 0.7727272727272727
+        },
+        "solidworks": {
+          "text": 0.8412698412698413,
+          "icon": 0.35714285714285715,
+          "avg": 0.7532467532467533
+        },
+        "android_studio": {
+          "text": 0.9166666666666666,
+          "icon": 0.6818181818181818,
+          "avg": 0.7875
+        },
+        "quartus": {
+          "text": 1.0,
+          "icon": 0.59375,
+          "avg": 0.7111111111111111
+        }
+      }
+    }
+  },
+  "KV-Ground-V2 (T2, zoom-in)": {
+    "link": "https://huggingface.co/kingsware-ai/KV-Ground-V2",
+    "description": "KV-Ground-V2 27B. Two calls with a 4x zoom around the first prediction. The authors tuned zoom on ScreenSpot-Pro. English, temperature 0 on H100. Of three runs, h100_t2_r2 was closest to the mean. All 1,581 predictions were rescored against the official annotations.",
+    "results": {
+      "overall": {
+        "text": 0.9273285568065507,
+        "icon": 0.6837748344370861,
+        "avg": 0.8342820999367488
+      },
+      "group": {
+        "Dev": {
+          "text": 0.961038961038961,
+          "icon": 0.7310344827586207,
+          "avg": 0.8494983277591973
+        },
+        "OS": {
+          "text": 0.9252336448598131,
+          "icon": 0.6853932584269663,
+          "avg": 0.8163265306122449
+        },
+        "CAD": {
+          "text": 0.9187817258883249,
+          "icon": 0.59375,
+          "avg": 0.8390804597701149
+        },
+        "Creative": {
+          "text": 0.8535353535353535,
+          "icon": 0.6643356643356644,
+          "avg": 0.7741935483870968
+        },
+        "Scientific": {
+          "text": 0.9444444444444444,
+          "icon": 0.6363636363636364,
+          "avg": 0.8110236220472441
+        },
+        "Office": {
+          "text": 0.9774011299435028,
+          "icon": 0.8113207547169812,
+          "avg": 0.9391304347826087
+        }
+      },
+      "application": {
+        "premiere": {
+          "text": 0.7857142857142857,
+          "icon": 0.75,
+          "avg": 0.7692307692307693
+        },
+        "windows_common": {
+          "text": 0.9117647058823529,
+          "icon": 0.6595744680851063,
+          "avg": 0.7654320987654321
+        },
+        "stata": {
+          "text": 1.0,
+          "icon": 0.8048780487804879,
+          "avg": 0.8367346938775511
+        },
+        "excel": {
+          "text": 0.9411764705882353,
+          "icon": 0.8461538461538461,
+          "avg": 0.921875
+        },
+        "davinci": {
+          "text": 0.9523809523809523,
+          "icon": 0.5652173913043478,
+          "avg": 0.75
+        },
+        "unreal_engine": {
+          "text": 0.9310344827586207,
+          "icon": 0.6666666666666666,
+          "avg": 0.8857142857142857
+        },
+        "vivado": {
+          "text": 0.9166666666666666,
+          "icon": 0.65625,
+          "avg": 0.8125
+        },
+        "fruitloops": {
+          "text": 0.8461538461538461,
+          "icon": 0.4838709677419355,
+          "avg": 0.6491228070175439
+        },
+        "blender": {
+          "text": 0.75,
+          "icon": 0.6666666666666666,
+          "avg": 0.7323943661971831
+        },
+        "quartus": {
+          "text": 1.0,
+          "icon": 0.625,
+          "avg": 0.7333333333333333
+        },
+        "eviews": {
+          "text": 0.9767441860465116,
+          "icon": 0.8571428571428571,
+          "avg": 0.96
+        },
+        "android_studio": {
+          "text": 0.9444444444444444,
+          "icon": 0.7272727272727273,
+          "avg": 0.825
+        },
+        "inventor": {
+          "text": 0.9830508474576272,
+          "icon": 0.45454545454545453,
+          "avg": 0.9
+        },
+        "autocad": {
+          "text": 0.8148148148148148,
+          "icon": 0.2857142857142857,
+          "avg": 0.7058823529411765
+        },
+        "word": {
+          "text": 1.0,
+          "icon": 0.9333333333333333,
+          "avg": 0.9880952380952381
+        },
+        "linux_common": {
+          "text": 0.8709677419354839,
+          "icon": 0.7368421052631579,
+          "avg": 0.82
+        },
+        "vmware": {
+          "text": 1.0,
+          "icon": 0.8888888888888888,
+          "avg": 0.975609756097561
+        },
+        "photoshop": {
+          "text": 0.9230769230769231,
+          "icon": 0.88,
+          "avg": 0.9019607843137255
+        },
+        "illustrator": {
+          "text": 1.0,
+          "icon": 0.6842105263157895,
+          "avg": 0.8064516129032258
+        },
+        "pycharm": {
+          "text": 0.925,
+          "icon": 0.7894736842105263,
+          "avg": 0.8589743589743589
+        },
+        "solidworks": {
+          "text": 0.9047619047619048,
+          "icon": 0.7142857142857143,
+          "avg": 0.8701298701298701
+        },
+        "powerpoint": {
+          "text": 0.9824561403508771,
+          "icon": 0.72,
+          "avg": 0.9024390243902439
+        },
+        "matlab": {
+          "text": 0.9054054054054054,
+          "icon": 0.9473684210526315,
+          "avg": 0.9139784946236559
+        },
+        "macos_common": {
+          "text": 0.9761904761904762,
+          "icon": 0.6956521739130435,
+          "avg": 0.8769230769230769
+        },
+        "origin": {
+          "text": 1.0,
+          "icon": 0.3023255813953488,
+          "avg": 0.5161290322580645
+        },
+        "vscode": {
+          "text": 0.9696969696969697,
+          "icon": 0.7272727272727273,
+          "avg": 0.8727272727272727
+        }
+      }
+    }
+  },
+  "KV-Ground-V2 (T3, prescale + zoom-in)": {
+    "link": "https://huggingface.co/kingsware-ai/KV-Ground-V2",
+    "description": "KV-Ground-V2 27B. Screenshots below 8.4 MP are upscaled 1.5x before two-pass zoom-in. The authors tuned zoom and prescaling on ScreenSpot-Pro. English, temperature 0 on H100. Of three runs, h100_t3_r1 was closest to the mean. All 1,581 predictions were rescored against the official annotations.",
+    "results": {
+      "overall": {
+        "text": 0.9293756397134084,
+        "icon": 0.7003311258278145,
+        "avg": 0.8418722327640734
+      },
+      "group": {
+        "CAD": {
+          "text": 0.9086294416243654,
+          "icon": 0.546875,
+          "avg": 0.8199233716475096
+        },
+        "Dev": {
+          "text": 0.9675324675324676,
+          "icon": 0.7586206896551724,
+          "avg": 0.8662207357859532
+        },
+        "Creative": {
+          "text": 0.8737373737373737,
+          "icon": 0.6713286713286714,
+          "avg": 0.7888563049853372
+        },
+        "OS": {
+          "text": 0.9252336448598131,
+          "icon": 0.7303370786516854,
+          "avg": 0.8367346938775511
+        },
+        "Office": {
+          "text": 0.9830508474576272,
+          "icon": 0.8301886792452831,
+          "avg": 0.9478260869565217
+        },
+        "Scientific": {
+          "text": 0.9305555555555556,
+          "icon": 0.6636363636363637,
+          "avg": 0.8149606299212598
+        }
+      },
+      "application": {
+        "davinci": {
+          "text": 0.9523809523809523,
+          "icon": 0.6086956521739131,
+          "avg": 0.7727272727272727
+        },
+        "vscode": {
+          "text": 0.9696969696969697,
+          "icon": 0.7727272727272727,
+          "avg": 0.8909090909090909
+        },
+        "quartus": {
+          "text": 1.0,
+          "icon": 0.75,
+          "avg": 0.8222222222222222
+        },
+        "photoshop": {
+          "text": 0.9230769230769231,
+          "icon": 0.96,
+          "avg": 0.9411764705882353
+        },
+        "solidworks": {
+          "text": 0.9206349206349206,
+          "icon": 0.5,
+          "avg": 0.8441558441558441
+        },
+        "linux_common": {
+          "text": 0.9032258064516129,
+          "icon": 0.7368421052631579,
+          "avg": 0.84
+        },
+        "powerpoint": {
+          "text": 0.9824561403508771,
+          "icon": 0.8,
+          "avg": 0.926829268292683
+        },
+        "unreal_engine": {
+          "text": 0.9310344827586207,
+          "icon": 0.5,
+          "avg": 0.8571428571428571
+        },
+        "stata": {
+          "text": 1.0,
+          "icon": 0.7317073170731707,
+          "avg": 0.7755102040816326
+        },
+        "vivado": {
+          "text": 0.9166666666666666,
+          "icon": 0.75,
+          "avg": 0.85
+        },
+        "excel": {
+          "text": 0.9607843137254902,
+          "icon": 0.8461538461538461,
+          "avg": 0.9375
+        },
+        "eviews": {
+          "text": 0.9767441860465116,
+          "icon": 0.8571428571428571,
+          "avg": 0.96
+        },
+        "blender": {
+          "text": 0.7857142857142857,
+          "icon": 0.7333333333333333,
+          "avg": 0.7746478873239436
+        },
+        "illustrator": {
+          "text": 1.0,
+          "icon": 0.631578947368421,
+          "avg": 0.7741935483870968
+        },
+        "autocad": {
+          "text": 0.8148148148148148,
+          "icon": 0.2857142857142857,
+          "avg": 0.7058823529411765
+        },
+        "origin": {
+          "text": 1.0,
+          "icon": 0.46511627906976744,
+          "avg": 0.6290322580645161
+        },
+        "macos_common": {
+          "text": 0.9523809523809523,
+          "icon": 0.7391304347826086,
+          "avg": 0.8769230769230769
+        },
+        "premiere": {
+          "text": 0.8571428571428571,
+          "icon": 0.7083333333333334,
+          "avg": 0.7884615384615384
+        },
+        "android_studio": {
+          "text": 0.9722222222222222,
+          "icon": 0.7272727272727273,
+          "avg": 0.8375
+        },
+        "word": {
+          "text": 1.0,
+          "icon": 0.8666666666666667,
+          "avg": 0.9761904761904762
+        },
+        "vmware": {
+          "text": 1.0,
+          "icon": 0.8888888888888888,
+          "avg": 0.975609756097561
+        },
+        "inventor": {
+          "text": 0.9322033898305084,
+          "icon": 0.18181818181818182,
+          "avg": 0.8142857142857143
+        },
+        "pycharm": {
+          "text": 0.925,
+          "icon": 0.7631578947368421,
+          "avg": 0.8461538461538461
+        },
+        "windows_common": {
+          "text": 0.9117647058823529,
+          "icon": 0.723404255319149,
+          "avg": 0.8024691358024691
+        },
+        "matlab": {
+          "text": 0.8783783783783784,
+          "icon": 0.8947368421052632,
+          "avg": 0.8817204301075269
+        },
+        "fruitloops": {
+          "text": 0.8461538461538461,
+          "icon": 0.4838709677419355,
+          "avg": 0.6491228070175439
+        }
+      }
+    }
+  },
+  "KV-Ground-V2 (T4, self-verify)": {
+    "link": "https://huggingface.co/kingsware-ai/KV-Ground-V2",
+    "description": "KV-Ground-V2 27B. The same model grounds, verifies, searches and votes, averaging about 14 calls per example. The authors tuned the self-verification agent on ScreenSpot-Pro. English, temperature 0 on H100. Of three runs, h100_t4_r2 was closest to the mean. All 1,581 predictions were rescored against the official annotations.",
+    "results": {
+      "overall": {
+        "text": 0.9518935516888434,
+        "icon": 0.7450331125827815,
+        "avg": 0.872865275142315
+      },
+      "group": {
+        "Dev": {
+          "text": 0.9675324675324676,
+          "icon": 0.7931034482758621,
+          "avg": 0.882943143812709
+        },
+        "Office": {
+          "text": 0.9830508474576272,
+          "icon": 0.8301886792452831,
+          "avg": 0.9478260869565217
+        },
+        "CAD": {
+          "text": 0.9441624365482234,
+          "icon": 0.640625,
+          "avg": 0.8697318007662835
+        },
+        "OS": {
+          "text": 0.9626168224299065,
+          "icon": 0.7865168539325843,
+          "avg": 0.8826530612244898
+        },
+        "Scientific": {
+          "text": 0.9583333333333334,
+          "icon": 0.7363636363636363,
+          "avg": 0.8622047244094488
+        },
+        "Creative": {
+          "text": 0.9090909090909091,
+          "icon": 0.6923076923076923,
+          "avg": 0.8181818181818182
+        }
+      },
+      "application": {
+        "stata": {
+          "text": 1.0,
+          "icon": 0.8780487804878049,
+          "avg": 0.8979591836734694
+        },
+        "fruitloops": {
+          "text": 0.8846153846153846,
+          "icon": 0.4838709677419355,
+          "avg": 0.6666666666666666
+        },
+        "windows_common": {
+          "text": 0.9411764705882353,
+          "icon": 0.7659574468085106,
+          "avg": 0.8395061728395061
+        },
+        "origin": {
+          "text": 1.0,
+          "icon": 0.46511627906976744,
+          "avg": 0.6290322580645161
+        },
+        "illustrator": {
+          "text": 1.0,
+          "icon": 0.631578947368421,
+          "avg": 0.7741935483870968
+        },
+        "macos_common": {
+          "text": 1.0,
+          "icon": 0.8260869565217391,
+          "avg": 0.9384615384615385
+        },
+        "word": {
+          "text": 1.0,
+          "icon": 0.8666666666666667,
+          "avg": 0.9761904761904762
+        },
+        "vivado": {
+          "text": 0.9375,
+          "icon": 0.71875,
+          "avg": 0.85
+        },
+        "excel": {
+          "text": 0.9607843137254902,
+          "icon": 0.8461538461538461,
+          "avg": 0.9375
+        },
+        "vscode": {
+          "text": 0.9696969696969697,
+          "icon": 0.9090909090909091,
+          "avg": 0.9454545454545454
+        },
+        "quartus": {
+          "text": 1.0,
+          "icon": 0.71875,
+          "avg": 0.8
+        },
+        "pycharm": {
+          "text": 0.925,
+          "icon": 0.8157894736842105,
+          "avg": 0.8717948717948718
+        },
+        "powerpoint": {
+          "text": 0.9824561403508771,
+          "icon": 0.8,
+          "avg": 0.926829268292683
+        },
+        "matlab": {
+          "text": 0.9324324324324325,
+          "icon": 0.9473684210526315,
+          "avg": 0.9354838709677419
+        },
+        "premiere": {
+          "text": 0.9285714285714286,
+          "icon": 0.8333333333333334,
+          "avg": 0.8846153846153846
+        },
+        "inventor": {
+          "text": 0.9830508474576272,
+          "icon": 0.36363636363636365,
+          "avg": 0.8857142857142857
+        },
+        "eviews": {
+          "text": 0.9767441860465116,
+          "icon": 1.0,
+          "avg": 0.98
+        },
+        "linux_common": {
+          "text": 0.9354838709677419,
+          "icon": 0.7894736842105263,
+          "avg": 0.88
+        },
+        "android_studio": {
+          "text": 0.9722222222222222,
+          "icon": 0.75,
+          "avg": 0.85
+        },
+        "davinci": {
+          "text": 0.9523809523809523,
+          "icon": 0.6521739130434783,
+          "avg": 0.7954545454545454
+        },
+        "vmware": {
+          "text": 1.0,
+          "icon": 0.8888888888888888,
+          "avg": 0.975609756097561
+        },
+        "solidworks": {
+          "text": 0.9365079365079365,
+          "icon": 0.7857142857142857,
+          "avg": 0.9090909090909091
+        },
+        "autocad": {
+          "text": 0.8888888888888888,
+          "icon": 0.42857142857142855,
+          "avg": 0.7941176470588235
+        },
+        "blender": {
+          "text": 0.8214285714285714,
+          "icon": 0.7333333333333333,
+          "avg": 0.8028169014084507
+        },
+        "unreal_engine": {
+          "text": 0.9655172413793104,
+          "icon": 0.5,
+          "avg": 0.8857142857142857
+        },
+        "photoshop": {
+          "text": 0.9615384615384616,
+          "icon": 0.92,
+          "avg": 0.9411764705882353
+        }
+      }
+    }
+  },
+  "Duvo Eye-2 (Holo-3.1-35B-A3B + SFT/GRPO)": {
+    "link": "https://huggingface.co/duvoai/duvo-eye-2",
+    "description": "Holo-3.1-35B-A3B fine-tuned with LoRA SFT and two rounds of GRPO on GroundCUA. Single pass with thinking disabled. Temperature 0. All 1,581 predictions were rescored against the official annotations. https://huggingface.co/datasets/duvoai/duvo-eye-2-evals",
+    "results": {
+      "group": {
+        "CAD": {
+          "icon": 0.5,
+          "text": 0.7563451776649747,
+          "avg": 0.6934865900383141
+        },
+        "Creative": {
+          "icon": 0.4965034965034965,
+          "text": 0.803030303030303,
+          "avg": 0.6744868035190615
+        },
+        "Dev": {
+          "icon": 0.6689655172413793,
+          "text": 0.8896103896103896,
+          "avg": 0.782608695652174
+        },
+        "OS": {
+          "icon": 0.7191011235955056,
+          "text": 0.8411214953271028,
+          "avg": 0.7857142857142857
+        },
+        "Office": {
+          "icon": 0.7924528301886793,
+          "text": 0.9096045197740112,
+          "avg": 0.8826086956521739
+        },
+        "Scientific": {
+          "icon": 0.5727272727272728,
+          "text": 0.8611111111111112,
+          "avg": 0.7362204724409449
+        }
+      },
+      "application": {
+        "android_studio": {
+          "icon": 0.6590909090909091,
+          "text": 0.9444444444444444,
+          "avg": 0.7875
+        },
+        "autocad": {
+          "icon": 0.0,
+          "text": 0.5925925925925926,
+          "avg": 0.47058823529411764
+        },
+        "blender": {
+          "icon": 0.6666666666666666,
+          "text": 0.6964285714285714,
+          "avg": 0.6901408450704225
+        },
+        "davinci": {
+          "icon": 0.4782608695652174,
+          "text": 0.8095238095238095,
+          "avg": 0.6363636363636364
+        },
+        "eviews": {
+          "icon": 1.0,
+          "text": 0.9069767441860465,
+          "avg": 0.92
+        },
+        "excel": {
+          "icon": 0.8461538461538461,
+          "text": 0.8823529411764706,
+          "avg": 0.875
+        },
+        "fruitloops": {
+          "icon": 0.3548387096774194,
+          "text": 0.7692307692307693,
+          "avg": 0.543859649122807
+        },
+        "illustrator": {
+          "icon": 0.42105263157894735,
+          "text": 1.0,
+          "avg": 0.6451612903225806
+        },
+        "inventor": {
+          "icon": 0.2727272727272727,
+          "text": 0.8305084745762712,
+          "avg": 0.7428571428571429
+        },
+        "linux_common": {
+          "icon": 0.7368421052631579,
+          "text": 0.8387096774193549,
+          "avg": 0.8
+        },
+        "macos_common": {
+          "icon": 0.6956521739130435,
+          "text": 0.8809523809523809,
+          "avg": 0.8153846153846154
+        },
+        "matlab": {
+          "icon": 0.7894736842105263,
+          "text": 0.8513513513513513,
+          "avg": 0.8387096774193549
+        },
+        "origin": {
+          "icon": 0.32558139534883723,
+          "text": 0.7368421052631579,
+          "avg": 0.45161290322580644
+        },
+        "photoshop": {
+          "icon": 0.64,
+          "text": 0.8846153846153846,
+          "avg": 0.7647058823529411
+        },
+        "powerpoint": {
+          "icon": 0.76,
+          "text": 0.8947368421052632,
+          "avg": 0.8536585365853658
+        },
+        "premiere": {
+          "icon": 0.4583333333333333,
+          "text": 0.75,
+          "avg": 0.6153846153846154
+        },
+        "pycharm": {
+          "icon": 0.6578947368421053,
+          "text": 0.875,
+          "avg": 0.7692307692307693
+        },
+        "quartus": {
+          "icon": 0.59375,
+          "text": 1.0,
+          "avg": 0.7111111111111111
+        },
+        "solidworks": {
+          "icon": 0.5714285714285714,
+          "text": 0.6984126984126984,
+          "avg": 0.6753246753246753
+        },
+        "stata": {
+          "icon": 0.6585365853658537,
+          "text": 1.0,
+          "avg": 0.7142857142857143
+        },
+        "unreal_engine": {
+          "icon": 0.6666666666666666,
+          "text": 0.9310344827586207,
+          "avg": 0.8857142857142857
+        },
+        "vivado": {
+          "icon": 0.65625,
+          "text": 0.8333333333333334,
+          "avg": 0.7625
+        },
+        "vmware": {
+          "icon": 0.4444444444444444,
+          "text": 0.96875,
+          "avg": 0.8536585365853658
+        },
+        "vscode": {
+          "icon": 0.9090909090909091,
+          "text": 0.7272727272727273,
+          "avg": 0.8
+        },
+        "windows_common": {
+          "icon": 0.723404255319149,
+          "text": 0.7941176470588235,
+          "avg": 0.7530864197530864
+        },
+        "word": {
+          "icon": 0.8,
+          "text": 0.9420289855072463,
+          "avg": 0.9166666666666666
+        }
+      },
+      "overall": {
+        "icon": 0.6109271523178808,
+        "text": 0.8393039918116684,
+        "avg": 0.7520556609740671
+      }
+    }
+  },
+  "Duvo Eye-2 (Zoom In)": {
+    "link": "https://huggingface.co/duvoai/duvo-eye-2",
+    "description": "Holo-3.1-35B-A3B fine-tuned with LoRA SFT and two rounds of GRPO on GroundCUA. Two passes. A half-width, half-height crop around the first prediction is resized to full resolution. The first point is kept if the second lands within 4% of a crop edge. Temperature 0. All 1,581 predictions were rescored against the official annotations. https://huggingface.co/datasets/duvoai/duvo-eye-2-evals",
+    "results": {
+      "group": {
+        "CAD": {
+          "icon": 0.515625,
+          "text": 0.8274111675126904,
+          "avg": 0.7509578544061303
+        },
+        "Creative": {
+          "icon": 0.5804195804195804,
+          "text": 0.8383838383838383,
+          "avg": 0.7302052785923754
+        },
+        "Dev": {
+          "icon": 0.7517241379310344,
+          "text": 0.9025974025974026,
+          "avg": 0.8294314381270903
+        },
+        "OS": {
+          "icon": 0.7303370786516854,
+          "text": 0.8691588785046729,
+          "avg": 0.8061224489795918
+        },
+        "Office": {
+          "icon": 0.8490566037735849,
+          "text": 0.9096045197740112,
+          "avg": 0.8956521739130435
+        },
+        "Scientific": {
+          "icon": 0.6454545454545455,
+          "text": 0.9166666666666666,
+          "avg": 0.7992125984251969
+        }
+      },
+      "application": {
+        "android_studio": {
+          "icon": 0.7727272727272727,
+          "text": 0.9722222222222222,
+          "avg": 0.8625
+        },
+        "autocad": {
+          "icon": 0.14285714285714285,
+          "text": 0.6666666666666666,
+          "avg": 0.5588235294117647
+        },
+        "blender": {
+          "icon": 0.6666666666666666,
+          "text": 0.6785714285714286,
+          "avg": 0.676056338028169
+        },
+        "davinci": {
+          "icon": 0.5652173913043478,
+          "text": 0.9047619047619048,
+          "avg": 0.7272727272727273
+        },
+        "eviews": {
+          "icon": 1.0,
+          "text": 0.9534883720930233,
+          "avg": 0.96
+        },
+        "excel": {
+          "icon": 0.9230769230769231,
+          "text": 0.8627450980392157,
+          "avg": 0.875
+        },
+        "fruitloops": {
+          "icon": 0.4838709677419355,
+          "text": 0.7692307692307693,
+          "avg": 0.6140350877192983
+        },
+        "illustrator": {
+          "icon": 0.5263157894736842,
+          "text": 1.0,
+          "avg": 0.7096774193548387
+        },
+        "inventor": {
+          "icon": 0.09090909090909091,
+          "text": 0.864406779661017,
+          "avg": 0.7428571428571429
+        },
+        "linux_common": {
+          "icon": 0.7368421052631579,
+          "text": 0.8387096774193549,
+          "avg": 0.8
+        },
+        "macos_common": {
+          "icon": 0.7391304347826086,
+          "text": 0.9047619047619048,
+          "avg": 0.8461538461538461
+        },
+        "matlab": {
+          "icon": 0.7894736842105263,
+          "text": 0.8918918918918919,
+          "avg": 0.8709677419354839
+        },
+        "origin": {
+          "icon": 0.4418604651162791,
+          "text": 0.8947368421052632,
+          "avg": 0.5806451612903226
+        },
+        "photoshop": {
+          "icon": 0.68,
+          "text": 0.9230769230769231,
+          "avg": 0.803921568627451
+        },
+        "powerpoint": {
+          "icon": 0.84,
+          "text": 0.9298245614035088,
+          "avg": 0.9024390243902439
+        },
+        "premiere": {
+          "icon": 0.5833333333333334,
+          "text": 0.8928571428571429,
+          "avg": 0.75
+        },
+        "pycharm": {
+          "icon": 0.7631578947368421,
+          "text": 0.875,
+          "avg": 0.8205128205128205
+        },
+        "quartus": {
+          "icon": 0.71875,
+          "text": 1.0,
+          "avg": 0.8
+        },
+        "solidworks": {
+          "icon": 0.7142857142857143,
+          "text": 0.7777777777777778,
+          "avg": 0.7662337662337663
+        },
+        "stata": {
+          "icon": 0.7317073170731707,
+          "text": 1.0,
+          "avg": 0.7755102040816326
+        },
+        "unreal_engine": {
+          "icon": 0.6666666666666666,
+          "text": 0.9655172413793104,
+          "avg": 0.9142857142857143
+        },
+        "vivado": {
+          "icon": 0.65625,
+          "text": 0.9375,
+          "avg": 0.825
+        },
+        "vmware": {
+          "icon": 0.5555555555555556,
+          "text": 0.96875,
+          "avg": 0.8780487804878049
+        },
+        "vscode": {
+          "icon": 0.8181818181818182,
+          "text": 0.7575757575757576,
+          "avg": 0.7818181818181819
+        },
+        "windows_common": {
+          "icon": 0.723404255319149,
+          "text": 0.8529411764705882,
+          "avg": 0.7777777777777778
+        },
+        "word": {
+          "icon": 0.8,
+          "text": 0.927536231884058,
+          "avg": 0.9047619047619048
+        }
+      },
+      "overall": {
+        "icon": 0.6721854304635762,
+        "text": 0.8741044012282497,
+        "avg": 0.7969639468690702
+      }
+    }
+  },
+  "DVB-Fovea v2 (Indeed-UI-8B + Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)": {
+    "link": "https://github.com/milesWWW/dvb-fovea-grounding/tree/5e3f7c9d2b153bb33e2a92b3c532237e374aa974",
+    "description": "DVB-Fovea v2 adds Indeed-UI-8B at two resolutions and combines nine proposals from four models using spatial consensus within 20 pixels. All 1,581 predictions were rescored against the official annotations.",
+    "results": {
+      "group": {
+        "CAD": {
+          "icon": 0.546875,
+          "text": 0.8578680203045685,
+          "avg": 0.7816091954022989
+        },
+        "Creative": {
+          "icon": 0.5734265734265734,
+          "text": 0.8838383838383839,
+          "avg": 0.7536656891495601
+        },
+        "Dev": {
+          "icon": 0.7517241379310344,
+          "text": 0.9415584415584416,
+          "avg": 0.8494983277591973
+        },
+        "OS": {
+          "icon": 0.6292134831460674,
+          "text": 0.8785046728971962,
+          "avg": 0.7653061224489796
+        },
+        "Office": {
+          "icon": 0.7547169811320755,
+          "text": 0.9548022598870056,
+          "avg": 0.908695652173913
+        },
+        "Scientific": {
+          "icon": 0.6181818181818182,
+          "text": 0.9097222222222222,
+          "avg": 0.7834645669291339
+        }
+      },
+      "application": {
+        "android_studio": {
+          "icon": 0.6136363636363636,
+          "text": 0.9166666666666666,
+          "avg": 0.75
+        },
+        "autocad": {
+          "icon": 0.14285714285714285,
+          "text": 0.6666666666666666,
+          "avg": 0.5588235294117647
+        },
+        "blender": {
+          "icon": 0.6666666666666666,
+          "text": 0.8214285714285714,
+          "avg": 0.7887323943661971
+        },
+        "davinci": {
+          "icon": 0.6086956521739131,
+          "text": 0.8571428571428571,
+          "avg": 0.7272727272727273
+        },
+        "eviews": {
+          "icon": 1.0,
+          "text": 0.9302325581395349,
+          "avg": 0.94
+        },
+        "excel": {
+          "icon": 0.6153846153846154,
+          "text": 0.9411764705882353,
+          "avg": 0.875
+        },
+        "fruitloops": {
+          "icon": 0.25806451612903225,
+          "text": 0.8461538461538461,
+          "avg": 0.5263157894736842
+        },
+        "illustrator": {
+          "icon": 0.631578947368421,
+          "text": 1.0,
+          "avg": 0.7741935483870968
+        },
+        "inventor": {
+          "icon": 0.2727272727272727,
+          "text": 0.9661016949152542,
+          "avg": 0.8571428571428571
+        },
+        "linux_common": {
+          "icon": 0.7368421052631579,
+          "text": 0.8709677419354839,
+          "avg": 0.82
+        },
+        "macos_common": {
+          "icon": 0.5217391304347826,
+          "text": 0.9047619047619048,
+          "avg": 0.7692307692307693
+        },
+        "matlab": {
+          "icon": 0.7368421052631579,
+          "text": 0.9054054054054054,
+          "avg": 0.8709677419354839
+        },
+        "origin": {
+          "icon": 0.46511627906976744,
+          "text": 0.8421052631578947,
+          "avg": 0.5806451612903226
+        },
+        "photoshop": {
+          "icon": 0.72,
+          "text": 1.0,
+          "avg": 0.8627450980392157
+        },
+        "powerpoint": {
+          "icon": 0.8,
+          "text": 0.9649122807017544,
+          "avg": 0.9146341463414634
+        },
+        "premiere": {
+          "icon": 0.6666666666666666,
+          "text": 0.8214285714285714,
+          "avg": 0.75
+        },
+        "pycharm": {
+          "icon": 0.7631578947368421,
+          "text": 0.925,
+          "avg": 0.8461538461538461
+        },
+        "quartus": {
+          "icon": 0.875,
+          "text": 1.0,
+          "avg": 0.9111111111111111
+        },
+        "solidworks": {
+          "icon": 0.6428571428571429,
+          "text": 0.7936507936507936,
+          "avg": 0.7662337662337663
+        },
+        "stata": {
+          "icon": 0.6585365853658537,
+          "text": 1.0,
+          "avg": 0.7142857142857143
+        },
+        "unreal_engine": {
+          "icon": 0.6666666666666666,
+          "text": 0.9655172413793104,
+          "avg": 0.9142857142857143
+        },
+        "vivado": {
+          "icon": 0.6875,
+          "text": 0.9166666666666666,
+          "avg": 0.825
+        },
+        "vmware": {
+          "icon": 0.8888888888888888,
+          "text": 0.96875,
+          "avg": 0.9512195121951219
+        },
+        "vscode": {
+          "icon": 0.7727272727272727,
+          "text": 0.9393939393939394,
+          "avg": 0.8727272727272727
+        },
+        "windows_common": {
+          "icon": 0.6382978723404256,
+          "text": 0.8529411764705882,
+          "avg": 0.7283950617283951
+        },
+        "word": {
+          "icon": 0.8,
+          "text": 0.9565217391304348,
+          "avg": 0.9285714285714286
+        }
+      },
+      "overall": {
+        "icon": 0.6456953642384106,
+        "text": 0.9037871033776868,
+        "avg": 0.8051865907653384
       }
     }
   }
