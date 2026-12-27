@@ -8,9 +8,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // ... [Keep your existing categories, fullDisplayNames, and displayNames objects here] ...
     const categories = {
-        "Development": ["android_studio", "pycharm", "vscode", "vmware", "unreal_engine"],
-        "Creative": ["photoshop", "blender", "premiere", "davinci", "illustrator", "fruitloops"],
-        "CAD": ["autocad", "solidworks", "inventor", "quartus", "vivado"],
+        "Development": ["android_studio", "pycharm", "vscode", "vmware", "quartus"],
+        "Creative": ["photoshop", "blender", "premiere", "davinci", "illustrator", "fruitloops", "unreal_engine"],
+        "CAD": ["autocad", "solidworks", "inventor", "vivado"],
         "Scientific": ["matlab", "origin", "eviews", "stata"],
         "Office": ["powerpoint", "excel", "word"],
         "Operating Systems": ["linux_common", "macos_common", "windows_common"]
