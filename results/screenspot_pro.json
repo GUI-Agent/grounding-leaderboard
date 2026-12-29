@@ -19600,8 +19600,8 @@
     }
   },
   "Navi Mark -02": {
-    "description": "Multi-stage visual grounding with stock Qwen3.5-397B at temperature 0. All 1,581 predictions were independently rescored against the official annotations.",
-    "link": "",
+    "description": "Multi-stage visual grounding with stock Qwen3.5-397B at temperature 0. All 1,581 predictions were independently rescored against the official annotations. The prediction checksum and summary are available in PR #10.",
+    "link": "https://github.com/GUI-Agent/grounding-leaderboard/pull/10",
     "results": {
       "application": {
         "android_studio": {
