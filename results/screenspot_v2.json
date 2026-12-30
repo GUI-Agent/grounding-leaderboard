@@ -721,5 +721,29 @@
       },
       "overall_avg": 0.9418238993710691
     }
+  },
+  "Manina-4B-HD-2.0": {
+    "link": "https://huggingface.co/manina-ai/Manina-4B-HD-2.0",
+    "description": "Pure native 4B grounding model on Qwen/Qwen3.5-4B (zero external spatial head; 2,560 visual tokens; greedy T=0) with confidence-gated AutoZoom (31.68% Pass-2 trigger on wide desktop/web, 0% on mobile; 1,196/1,272 = 94.03%; 1-Pass = 93.95%; stock llama.cpp Q4_K_M GGUF = 94.34%). Per-sample predictions (1,272 rows, SHA-256: e2c02259f9240502b75a9cd58ffc71601383f2656a1dae7f1dddc81c94808f98) included in repo.",
+    "results": {
+      "platform": {
+        "desktop": {
+          "text": 0.979381443298969,
+          "icon": 0.9142857142857143,
+          "avg": 0.9520958083832335
+        },
+        "mobile": {
+          "text": 0.9896551724137931,
+          "icon": 0.9004739336492891,
+          "avg": 0.9520958083832335
+        },
+        "web": {
+          "text": 0.9444444444444444,
+          "icon": 0.8866995073891626,
+          "avg": 0.9176201372997712
+        }
+      },
+      "overall_avg": 0.940251572327044
+    }
   }
 }
