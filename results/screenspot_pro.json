@@ -19598,5 +19598,180 @@
         "avg": 0.6470588235294118
       }
     }
+  },
+  "GAMA-Cascade v8 (consensus, candidate)": {
+    "description": "GAMA-Cascade v8 (candidate) — offline geometric consensus of six published per-item predictions (v7 cascade, our 27B v36 zoom50, Indeed-UI-32B, KV-Ground-8B, GUI-Owl-1.5-32B, our 27B v1 zoom50). Normalized contacts: count experts within 0.008 radius, deterministic tie-break. Computed from cached predictions; NOT a new independent inference run; +10 items vs v7 (McNemar p=0.064). Per-item file and caveats: https://huggingface.co/BH-Language-AI/gama-cascade-sspro/tree/main/predictions",
+    "link": "https://huggingface.co/BH-Language-AI/gama-cascade-sspro",
+    "results": {
+      "group": {
+        "CAD": {
+          "avg": 0.8697318007662835,
+          "text": 0.934010152284264,
+          "icon": 0.671875
+        },
+        "Creative": {
+          "avg": 0.8152492668621701,
+          "text": 0.8838383838383839,
+          "icon": 0.7202797202797203
+        },
+        "Dev": {
+          "avg": 0.8695652173913043,
+          "text": 0.935064935064935,
+          "icon": 0.8
+        },
+        "OS": {
+          "avg": 0.7908163265306123,
+          "text": 0.8691588785046729,
+          "icon": 0.6966292134831461
+        },
+        "Office": {
+          "avg": 0.9565217391304348,
+          "text": 0.9717514124293786,
+          "icon": 0.9056603773584906
+        },
+        "Scientific": {
+          "avg": 0.8858267716535433,
+          "text": 0.9583333333333334,
+          "icon": 0.7909090909090909
+        }
+      },
+      "application": {
+        "android_studio": {
+          "avg": 0.825,
+          "text": 0.9444444444444444,
+          "icon": 0.7272727272727273
+        },
+        "autocad": {
+          "avg": 0.7647058823529411,
+          "text": 0.9259259259259259,
+          "icon": 0.14285714285714285
+        },
+        "blender": {
+          "avg": 0.8450704225352113,
+          "text": 0.8571428571428571,
+          "icon": 0.8
+        },
+        "davinci": {
+          "avg": 0.8181818181818182,
+          "text": 0.9523809523809523,
+          "icon": 0.6956521739130435
+        },
+        "eviews": {
+          "avg": 1.0,
+          "text": 1.0,
+          "icon": 1.0
+        },
+        "excel": {
+          "avg": 0.9375,
+          "text": 0.9215686274509803,
+          "icon": 1.0
+        },
+        "fruitloops": {
+          "avg": 0.631578947368421,
+          "text": 0.8461538461538461,
+          "icon": 0.45161290322580644
+        },
+        "illustrator": {
+          "avg": 0.7741935483870968,
+          "text": 0.8333333333333334,
+          "icon": 0.7368421052631579
+        },
+        "inventor": {
+          "avg": 0.8857142857142857,
+          "text": 0.9661016949152542,
+          "icon": 0.45454545454545453
+        },
+        "linux_common": {
+          "avg": 0.88,
+          "text": 0.9354838709677419,
+          "icon": 0.7894736842105263
+        },
+        "macos_common": {
+          "avg": 0.7076923076923077,
+          "text": 0.8095238095238095,
+          "icon": 0.5217391304347826
+        },
+        "matlab": {
+          "avg": 0.9247311827956989,
+          "text": 0.918918918918919,
+          "icon": 0.9473684210526315
+        },
+        "origin": {
+          "avg": 0.7258064516129032,
+          "text": 1.0,
+          "icon": 0.6046511627906976
+        },
+        "photoshop": {
+          "avg": 0.9411764705882353,
+          "text": 0.9615384615384616,
+          "icon": 0.92
+        },
+        "powerpoint": {
+          "avg": 0.9634146341463414,
+          "text": 1.0,
+          "icon": 0.88
+        },
+        "premiere": {
+          "avg": 0.8269230769230769,
+          "text": 0.8214285714285714,
+          "icon": 0.8333333333333334
+        },
+        "pycharm": {
+          "avg": 0.8461538461538461,
+          "text": 0.9,
+          "icon": 0.7894736842105263
+        },
+        "quartus": {
+          "avg": 0.8888888888888888,
+          "text": 1.0,
+          "icon": 0.84375
+        },
+        "solidworks": {
+          "avg": 0.8701298701298701,
+          "text": 0.9206349206349206,
+          "icon": 0.6428571428571429
+        },
+        "stata": {
+          "avg": 0.8979591836734694,
+          "text": 1.0,
+          "icon": 0.8780487804878049
+        },
+        "unreal_engine": {
+          "avg": 0.8857142857142857,
+          "text": 0.9310344827586207,
+          "icon": 0.6666666666666666
+        },
+        "vivado": {
+          "avg": 0.9,
+          "text": 0.9166666666666666,
+          "icon": 0.875
+        },
+        "vmware": {
+          "avg": 0.975609756097561,
+          "text": 1.0,
+          "icon": 0.8888888888888888
+        },
+        "vscode": {
+          "avg": 0.8727272727272727,
+          "text": 0.8787878787878788,
+          "icon": 0.8636363636363636
+        },
+        "windows_common": {
+          "avg": 0.8024691358024691,
+          "text": 0.8823529411764706,
+          "icon": 0.7446808510638298
+        },
+        "word": {
+          "avg": 0.9642857142857143,
+          "text": 0.9855072463768116,
+          "icon": 0.8666666666666667
+        }
+      },
+      "overall": {
+        "avg": 0.8633776091081594,
+        "text": 0.9273285568065507,
+        "icon": 0.7599337748344371
+      }
+    }
   }
 }
